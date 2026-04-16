@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Job Recommendation</title>
+  </head>
+  <body>
+    <h2>Enter Your Skills</h2>
+
+    <input type="text" id="profile" placeholder="Python Django SQL" />
+    <button onclick="getJobs()">Get Jobs</button>
+
+    <div id="jobs"></div>
+
+    <script>
+      function getJobs() {
+        let profile = document.getElementById("profile").value;
+
+        fetch("http://127.0.0.1:5000/recommend", {
+          // use 127.0.0.1 instead of localhost sometimes fixes issues
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ profile: profile }),
+        })
+          .then((res) => res.json())
+          .then((data) => {
+            let html = "<h2>Recommended Jobs</h2>";
+
+            // Access the recommendations array
+            if (!data.recommendations || data.recommendations.length === 0) {
+              html += "<p>No jobs found for this profile.</p>";
+            } else {
+              data.recommendations.forEach((job) => {
+                html += `
+              <div style="border:1px solid #ccc; padding:10px; margin:5px 0;">
+                <h3>${job.title}</h3>
+                <p><strong>Company:</strong> ${job.company}</p>
+                <p><strong>Skills:</strong> ${job.skills}</p>
+              </div>
+            `;
+              });
+            }
+
+            document.getElementById("jobs").innerHTML = html;
+          })
+          .catch((err) => {
+            document.getElementById("jobs").innerHTML =
+              `<p style="color:red;">Error: ${err}</p>`;
+          });
+      }
+    </script>
+  </body>
+</html>

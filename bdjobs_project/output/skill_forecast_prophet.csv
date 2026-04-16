@@ -1,0 +1,76 @@
+skill,month,count,forecast,ci_lower,ci_upper,type,trend_score
+teaching,2026-03,6.0,,,,actual,
+teaching,2026-04,11.0,,,,actual,
+teaching,2026-05,,15.84,15.84,15.84,forecast,4.9194
+teaching,2026-06,,20.84,20.84,20.84,forecast,4.9194
+teaching,2026-07,,25.68,25.68,25.68,forecast,4.9194
+accounts and finance,2026-03,6.0,,,,actual,
+accounts and finance,2026-04,4.0,,,,actual,
+accounts and finance,2026-05,,2.06,2.06,2.06,forecast,-1.9677
+accounts and finance,2026-06,,0.06,0.06,0.06,forecast,-1.9677
+accounts and finance,2026-07,,0.0,0.0,0.0,forecast,-1.9677
+lesson planning,2026-03,1.0,,,,actual,
+lesson planning,2026-04,9.0,,,,actual,
+lesson planning,2026-05,,16.74,16.74,16.74,forecast,7.871
+lesson planning,2026-06,,24.74,24.74,24.74,forecast,7.871
+lesson planning,2026-07,,32.48,32.48,32.48,forecast,7.871
+erp software,2026-03,6.0,,,,actual,
+erp software,2026-04,2.0,,,,actual,
+erp software,2026-05,,0.0,0.0,0.0,forecast,-3.9355
+erp software,2026-06,,0.0,0.0,0.0,forecast,-3.9355
+erp software,2026-07,,0.0,0.0,0.0,forecast,-3.9355
+accounting,2026-03,5.0,,,,actual,
+accounting,2026-04,3.0,,,,actual,
+accounting,2026-05,,1.06,1.06,1.06,forecast,-1.9677
+accounting,2026-06,,0.0,0.0,0.0,forecast,-1.9677
+accounting,2026-07,,0.0,0.0,0.0,forecast,-1.9677
+supply chain management,2026-03,5.0,,,,actual,
+supply chain management,2026-04,3.0,,,,actual,
+supply chain management,2026-05,,1.06,1.06,1.06,forecast,-1.9677
+supply chain management,2026-06,,0.0,0.0,0.0,forecast,-1.9677
+supply chain management,2026-07,,0.0,0.0,0.0,forecast,-1.9677
+curriculum development,2026-03,1.0,,,,actual,
+curriculum development,2026-04,7.0,,,,actual,
+curriculum development,2026-05,,12.81,12.81,12.81,forecast,5.9032
+curriculum development,2026-06,,18.81,18.81,18.81,forecast,5.9032
+curriculum development,2026-07,,24.61,24.61,24.61,forecast,5.9032
+administration,2026-03,5.0,,,,actual,
+administration,2026-04,3.0,,,,actual,
+administration,2026-05,,1.06,1.06,1.06,forecast,-1.9677
+administration,2026-06,,0.0,0.0,0.0,forecast,-1.9677
+administration,2026-07,,0.0,0.0,0.0,forecast,-1.9677
+accounting software,2026-03,2.0,,,,actual,
+accounting software,2026-04,5.0,,,,actual,
+accounting software,2026-05,,7.9,7.9,7.9,forecast,2.9516
+accounting software,2026-06,,10.9,10.9,10.9,forecast,2.9516
+accounting software,2026-07,,13.81,13.81,13.81,forecast,2.9516
+communication,2026-03,5.0,,,,actual,
+communication,2026-04,2.0,,,,actual,
+communication,2026-05,,0.0,0.0,0.0,forecast,-2.9516
+communication,2026-06,,0.0,0.0,0.0,forecast,-2.9516
+communication,2026-07,,0.0,0.0,0.0,forecast,-2.9516
+sales & marketing,2026-03,2.0,,,,actual,
+sales & marketing,2026-04,5.0,,,,actual,
+sales & marketing,2026-05,,7.9,7.9,7.9,forecast,2.9516
+sales & marketing,2026-06,,10.9,10.9,10.9,forecast,2.9516
+sales & marketing,2026-07,,13.81,13.81,13.81,forecast,2.9516
+education,2026-03,5.0,,,,actual,
+education,2026-04,2.0,,,,actual,
+education,2026-05,,0.0,0.0,0.0,forecast,-2.9516
+education,2026-06,,0.0,0.0,0.0,forecast,-2.9516
+education,2026-07,,0.0,0.0,0.0,forecast,-2.9516
+project management,2026-03,1.0,,,,actual,
+project management,2026-04,5.0,,,,actual,
+project management,2026-05,,8.87,8.87,8.87,forecast,3.9355
+project management,2026-06,,12.87,12.87,12.87,forecast,3.9355
+project management,2026-07,,16.74,16.74,16.74,forecast,3.9355
+merchandising,2026-03,1.0,,,,actual,
+merchandising,2026-04,5.0,,,,actual,
+merchandising,2026-05,,8.87,8.87,8.87,forecast,3.9355
+merchandising,2026-06,,12.87,12.87,12.87,forecast,3.9355
+merchandising,2026-07,,16.74,16.74,16.74,forecast,3.9355
+accounting data entry,2026-03,4.0,,,,actual,
+accounting data entry,2026-04,2.0,,,,actual,
+accounting data entry,2026-05,,0.06,0.06,0.06,forecast,-1.9677
+accounting data entry,2026-06,,0.0,0.0,0.0,forecast,-1.9677
+accounting data entry,2026-07,,0.0,0.0,0.0,forecast,-1.9677

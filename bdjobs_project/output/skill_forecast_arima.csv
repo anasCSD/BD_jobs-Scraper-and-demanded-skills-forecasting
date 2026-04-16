@@ -1,0 +1,226 @@
+skill,month,count,forecast,ci_lower,ci_upper,type,arima_order,trend_score
+teaching,2025-05,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-06,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-07,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-08,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-09,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-10,0.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-11,0.92,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-12,2.51,,,,simulated,"(1, 1, 1)",0.99
+teaching,2025-12,4.53,,,,simulated,"(1, 1, 1)",0.99
+teaching,2026-01,6.0,,,,simulated,"(1, 1, 1)",0.99
+teaching,2026-03,6.0,,,,actual,"(1, 1, 1)",0.99
+teaching,2026-04,11.0,,,,actual,"(1, 1, 1)",0.99
+teaching,2026-05,,13.35,11.89,14.8,forecast,"(1, 1, 1)",0.99
+teaching,2026-05,,15.87,13.82,17.93,forecast,"(1, 1, 1)",0.99
+teaching,2026-06,,18.58,16.06,21.1,forecast,"(1, 1, 1)",0.99
+accounts and finance,2025-05,7.32,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-06,6.23,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-07,6.4,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-08,6.12,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-09,7.17,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-10,8.94,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-11,7.85,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-12,7.58,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2025-12,7.29,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2026-01,6.0,,,,simulated,"(1, 1, 1)",-0.6516
+accounts and finance,2026-03,6.0,,,,actual,"(1, 1, 1)",-0.6516
+accounts and finance,2026-04,4.0,,,,actual,"(1, 1, 1)",-0.6516
+accounts and finance,2026-05,,2.96,1.78,4.14,forecast,"(1, 1, 1)",-0.6516
+accounts and finance,2026-05,,2.87,1.2,4.54,forecast,"(1, 1, 1)",-0.6516
+accounts and finance,2026-06,,2.16,0.11,4.21,forecast,"(1, 1, 1)",-0.6516
+lesson planning,2025-05,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-06,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-07,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-08,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-09,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-10,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-11,0.41,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-12,0.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2025-12,0.23,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2026-01,1.0,,,,simulated,"(1, 1, 1)",-0.99
+lesson planning,2026-03,1.0,,,,actual,"(1, 1, 1)",-0.99
+lesson planning,2026-04,9.0,,,,actual,"(1, 1, 1)",-0.99
+lesson planning,2026-05,,4.14,1.26,7.01,forecast,"(1, 1, 1)",-0.99
+lesson planning,2026-05,,10.01,5.94,14.08,forecast,"(1, 1, 1)",-0.99
+lesson planning,2026-06,,5.25,0.27,10.24,forecast,"(1, 1, 1)",-0.99
+erp software,2025-05,12.42,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-06,14.03,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-07,11.64,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-08,12.69,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-09,11.75,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-10,8.45,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-11,8.23,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-12,7.6,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2025-12,7.3,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2026-01,6.0,,,,simulated,"(1, 1, 1)",0.4561
+erp software,2026-03,6.0,,,,actual,"(1, 1, 1)",0.4561
+erp software,2026-04,2.0,,,,actual,"(1, 1, 1)",0.4561
+erp software,2026-05,,2.12,0.45,3.79,forecast,"(1, 1, 1)",0.4561
+erp software,2026-05,,1.71,0.0,4.07,forecast,"(1, 1, 1)",0.4561
+erp software,2026-06,,1.05,0.0,3.94,forecast,"(1, 1, 1)",0.4561
+accounting,2025-05,7.98,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-06,9.23,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-07,8.83,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-08,8.17,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-09,7.19,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-10,5.75,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-11,4.81,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-12,5.01,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2025-12,5.96,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2026-01,5.0,,,,simulated,"(1, 1, 1)",0.5831
+accounting,2026-03,5.0,,,,actual,"(1, 1, 1)",0.5831
+accounting,2026-04,3.0,,,,actual,"(1, 1, 1)",0.5831
+accounting,2026-05,,2.75,1.75,3.76,forecast,"(1, 1, 1)",0.5831
+accounting,2026-05,,2.41,0.99,3.83,forecast,"(1, 1, 1)",0.5831
+accounting,2026-06,,2.02,0.28,3.76,forecast,"(1, 1, 1)",0.5831
+supply chain management,2025-05,10.09,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-06,8.51,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-07,8.58,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-08,8.26,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-09,7.11,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-10,8.58,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-11,7.4,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-12,5.7,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2025-12,5.26,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2026-01,5.0,,,,simulated,"(1, 1, 1)",-0.1399
+supply chain management,2026-03,5.0,,,,actual,"(1, 1, 1)",-0.1399
+supply chain management,2026-04,3.0,,,,actual,"(1, 1, 1)",-0.1399
+supply chain management,2026-05,,3.41,2.53,4.29,forecast,"(1, 1, 1)",-0.1399
+supply chain management,2026-05,,2.71,1.47,3.95,forecast,"(1, 1, 1)",-0.1399
+supply chain management,2026-06,,2.17,0.65,3.69,forecast,"(1, 1, 1)",-0.1399
+curriculum development,2025-05,0.0,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-06,0.0,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-07,0.0,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-08,0.17,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-09,0.0,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-10,0.13,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-11,0.6,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-12,1.34,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2025-12,1.2,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2026-01,1.0,,,,simulated,"(1, 1, 1)",0.2563
+curriculum development,2026-03,1.0,,,,actual,"(1, 1, 1)",0.2563
+curriculum development,2026-04,7.0,,,,actual,"(1, 1, 1)",0.2563
+curriculum development,2026-05,,4.36,2.4,6.31,forecast,"(1, 1, 1)",0.2563
+curriculum development,2026-05,,3.9,1.13,6.66,forecast,"(1, 1, 1)",0.2563
+curriculum development,2026-06,,3.99,0.61,7.38,forecast,"(1, 1, 1)",0.2563
+administration,2025-05,17.67,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-06,13.71,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-07,12.24,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-08,12.67,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-09,11.26,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-10,9.09,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-11,8.38,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-12,6.3,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2025-12,4.9,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2026-01,5.0,,,,simulated,"(1, 0, 1)",-0.3752
+administration,2026-03,5.0,,,,actual,"(1, 0, 1)",-0.3752
+administration,2026-04,3.0,,,,actual,"(1, 0, 1)",-0.3752
+administration,2026-05,,9.84,6.18,13.5,forecast,"(1, 0, 1)",-0.3752
+administration,2026-05,,20.12,14.95,25.3,forecast,"(1, 0, 1)",-0.3752
+administration,2026-06,,29.11,22.77,35.45,forecast,"(1, 0, 1)",-0.3752
+accounting software,2025-05,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-06,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-07,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-08,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-09,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-10,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-11,0.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-12,1.48,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2025-12,1.34,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2026-01,2.0,,,,simulated,"(1, 1, 1)",-0.99
+accounting software,2026-03,2.0,,,,actual,"(1, 1, 1)",-0.99
+accounting software,2026-04,5.0,,,,actual,"(1, 1, 1)",-0.99
+accounting software,2026-05,,4.26,3.19,5.32,forecast,"(1, 1, 1)",-0.99
+accounting software,2026-05,,5.7,4.2,7.2,forecast,"(1, 1, 1)",-0.99
+accounting software,2026-06,,4.98,3.14,6.82,forecast,"(1, 1, 1)",-0.99
+communication,2025-05,13.16,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-06,11.48,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-07,11.6,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-08,10.29,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-09,8.34,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-10,8.16,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-11,8.37,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-12,8.21,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2025-12,6.07,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2026-01,5.0,,,,simulated,"(1, 1, 1)",-0.1339
+communication,2026-03,5.0,,,,actual,"(1, 1, 1)",-0.1339
+communication,2026-04,2.0,,,,actual,"(1, 1, 1)",-0.1339
+communication,2026-05,,2.64,1.63,3.65,forecast,"(1, 1, 1)",-0.1339
+communication,2026-05,,1.56,0.12,2.99,forecast,"(1, 1, 1)",-0.1339
+communication,2026-06,,0.7,0.0,2.45,forecast,"(1, 1, 1)",-0.1339
+sales & marketing,2025-05,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-06,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-07,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-08,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-09,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-10,0.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-11,0.26,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-12,1.25,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2025-12,1.41,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2026-01,2.0,,,,simulated,"(1, 1, 1)",-0.99
+sales & marketing,2026-03,2.0,,,,actual,"(1, 1, 1)",-0.99
+sales & marketing,2026-04,5.0,,,,actual,"(1, 1, 1)",-0.99
+sales & marketing,2026-05,,4.13,3.09,5.17,forecast,"(1, 1, 1)",-0.99
+sales & marketing,2026-05,,5.7,4.22,7.17,forecast,"(1, 1, 1)",-0.99
+sales & marketing,2026-06,,4.85,3.04,6.66,forecast,"(1, 1, 1)",-0.99
+education,2025-05,12.32,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-06,11.23,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-07,8.13,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-08,6.91,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-09,6.26,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-10,6.21,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-11,5.7,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-12,5.23,,,,simulated,"(1, 0, 1)",-0.2885
+education,2025-12,5.62,,,,simulated,"(1, 0, 1)",-0.2885
+education,2026-01,5.0,,,,simulated,"(1, 0, 1)",-0.2885
+education,2026-03,5.0,,,,actual,"(1, 0, 1)",-0.2885
+education,2026-04,2.0,,,,actual,"(1, 0, 1)",-0.2885
+education,2026-05,,6.01,3.63,8.39,forecast,"(1, 0, 1)",-0.2885
+education,2026-05,,13.43,10.06,16.8,forecast,"(1, 0, 1)",-0.2885
+education,2026-06,,19.87,15.74,23.99,forecast,"(1, 0, 1)",-0.2885
+project management,2025-05,0.0,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-06,0.33,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-07,0.5,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-08,0.91,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-09,0.0,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-10,0.0,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-11,0.0,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-12,0.45,,,,simulated,"(1, 1, 1)",-0.99
+project management,2025-12,0.81,,,,simulated,"(1, 1, 1)",-0.99
+project management,2026-01,1.0,,,,simulated,"(1, 1, 1)",-0.99
+project management,2026-03,1.0,,,,actual,"(1, 1, 1)",-0.99
+project management,2026-04,5.0,,,,actual,"(1, 1, 1)",-0.99
+project management,2026-05,,5.05,3.67,6.43,forecast,"(1, 1, 1)",-0.99
+project management,2026-05,,5.9,3.95,7.86,forecast,"(1, 1, 1)",-0.99
+project management,2026-06,,5.96,3.57,8.36,forecast,"(1, 1, 1)",-0.99
+merchandising,2025-05,0.78,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-06,0.0,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-07,0.0,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-08,0.38,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-09,0.0,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-10,0.48,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-11,0.4,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-12,0.35,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2025-12,0.1,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2026-01,1.0,,,,simulated,"(1, 1, 1)",-0.99
+merchandising,2026-03,1.0,,,,actual,"(1, 1, 1)",-0.99
+merchandising,2026-04,5.0,,,,actual,"(1, 1, 1)",-0.99
+merchandising,2026-05,,3.84,2.36,5.32,forecast,"(1, 1, 1)",-0.99
+merchandising,2026-05,,5.53,3.43,7.62,forecast,"(1, 1, 1)",-0.99
+merchandising,2026-06,,4.39,1.83,6.95,forecast,"(1, 1, 1)",-0.99
+accounting data entry,2025-05,5.97,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-06,6.19,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-07,5.18,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-08,5.4,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-09,4.71,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-10,5.31,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-11,5.05,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-12,4.34,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2025-12,4.05,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2026-01,4.0,,,,simulated,"(1, 1, 1)",-0.2987
+accounting data entry,2026-03,4.0,,,,actual,"(1, 1, 1)",-0.2987
+accounting data entry,2026-04,2.0,,,,actual,"(1, 1, 1)",-0.2987
+accounting data entry,2026-05,,3.53,2.89,4.17,forecast,"(1, 1, 1)",-0.2987
+accounting data entry,2026-05,,2.77,1.86,3.68,forecast,"(1, 1, 1)",-0.2987
+accounting data entry,2026-06,,2.69,1.58,3.81,forecast,"(1, 1, 1)",-0.2987
